@@ -1,0 +1,4 @@
+[general]
+import = [
+	"~/.config/alacritty/themes/gruvbox_msd_edit.toml"
+]

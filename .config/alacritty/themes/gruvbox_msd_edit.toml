@@ -1,0 +1,26 @@
+# Colors (Gruvbox Material Soft Dark)
+# *corresponding to VS Code theme
+
+[colors.primary]
+foreground = "#fbf1c7"    # colors.terminal.foreground
+background = "#32302f"    # colors.terminal.background
+
+[colors.normal]
+black   = "#242220"       # colors.terminal.ansiBlack
+red     = "#ea6962"       # colors.terminal.ansiRed
+green   = "#a9b665"       # colors.terminal.ansiGreen
+yellow  = "#d8a657"       # colors.terminal.ansiYellow
+blue    = "#7daea3"       # colors.terminal.ansiBlue
+magenta = "#d3869b"       # colors.terminal.ansiMagenta
+cyan    = "#89b482"       # colors.terminal.ansiCyan
+white   = "#f9f5d7"       # colors.terminal.ansiWhite
+
+[colors.bright]
+black   = "#0d0907"       # colors.terminal.ansiBrightBlack
+red     = "#c14a4a"       # colors.terminal.ansiBrightRed
+green   = "#6c782e"       # colors.terminal.ansiBrightGreen
+yellow  = "#b47109"       # colors.terminal.ansiBrightYellow
+blue    = "#45707a"       # colors.terminal.ansiBrightBlue
+magenta = "#ab62b1"       # colors.terminal.ansiBrightMagenta
+cyan    = "#4c7a5d"       # colors.terminal.ansiBrightCyan
+white   = "#ccbeb8"       # colors.terminal.ansiBrightWhite
