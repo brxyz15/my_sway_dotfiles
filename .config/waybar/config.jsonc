@@ -116,7 +116,8 @@
     "clock": {
         // "timezone": "America/New_York",
         "tooltip-format": "{:%d-%m-%Y}",
-        "format": "{:%H:%M}"
+        "format": "{:%H:%M}",
+	"on-click": "gnome-calendar"
     },
     "cpu": {
         "format": "{usage}% ",
