@@ -117,7 +117,7 @@
         // "timezone": "America/New_York",
         "tooltip-format": "{:%d-%m-%Y}",
         "format": "{:%H:%M}",
-	"on-click": "gnome-calendar"
+	"on-click": "alacritty -e calcurse"
     },
     "cpu": {
         "format": "{usage}% ",
@@ -180,7 +180,7 @@
         "format-linked": "{ifname} (No IP) <span color =\"#d4be98\"></span>",
         "format-disconnected": "Disconnected <span color =\"#d4be98\">⚠</span>",
         //"format-alt": "{ifname}: {ipaddr}/{cidr}",
-	"on-click": "nm-connection-editor"
+	"on-click": "alacritty -e nmtui"
     },
     "pulseaudio": {
         // "scroll-step": 1, // %, can be a float
